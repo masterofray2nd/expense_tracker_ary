@@ -1,5 +1,7 @@
 /* =========================================================
-   Expense Tracker App — style.css
+   Ary FinExp — style.css
+   Personal Finance & Expense Tracker App
+   Copyright @ Aryanto corp
    Penamaan class menggunakan konvensi BEM dengan namespace "tracker"
    ========================================================= */
 
@@ -12,8 +14,8 @@
   --text-dark: #09090B;
   --text-muted: #71717A;
 
-  --accent-blue: #2563EB;
-  --accent-light: #EFF6FF;
+  --accent-primary: #e89f0c;
+  --accent-light: #FEF9E7;
 
   --color-income: #10B981;
   --bg-income: #ECFDF5;
